@@ -1,4 +1,3 @@
-# Digital-Logic-Stopwatch
 # Digital Logic Stopwatch
 
 A stopwatch and countdown timer written in Verilog for the Basys 3 FPGA board. Time is shown on the four-digit seven-segment display as `SS.hh` (seconds and hundredths), from `00.00` to `99.99`.
