@@ -54,5 +54,4 @@ To build from source:
 
 - The buttons are not debounced or synchronized, so a press may occasionally register more than once.
 - Press reset after changing modes to load the correct starting value.
-- A preset digit above 9 is invalid and may show as blank or count incorrectly.<img width="652" height="862" alt="andrewnsiah1-digital-logic-stopwatch-diagram" src="https://github.com/user-attachments/assets/2f835908-4ff1-41ee-933f-7530da28a37a" />
-
+- A preset digit above 9 is invalid and may show as blank or count incorrectly.
